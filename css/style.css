@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  text-decoration: none;
+}
+
+.header-section {
+  background: url("../img/bg.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+
+  & header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 70px;
+
+    & nav {
+      display: flex;
+      gap: 39px;
+      
+      & a {
+        color: #000;
+      }
+    }
+
+    & .minha-viagem {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+
+      & a {
+        background-color: transparent;
+        border: #F72585 2px solid;
+        padding: 10px;
+        border-radius: 30px;
+        color: #F72585;
+      }
+    }
+  }
+
+  & #home {
+
+    & .configuracao-viagem {
+      width: 701px;
+      background-color: #FFFFFF;
+      display: flex;
+      padding: 28px 66px;
+      align-items: center;
+      justify-content: space-between;
+      border-radius: 100px;
+      margin: auto;
+      box-shadow: 4px 4px 14px rgba(0,0,0,0.4);
+
+      & .config {
+        display: flex;
+        flex-direction: column;
+        gap: 10.5px;
+
+        & select {
+          width: 80px;
+          border: none;
+          outline: none;
+        }
+      }
+
+      & a {
+        display: flex;
+        color: #fff;
+        background-color: #F72585;
+        padding: 14px 40px;
+        gap: 12px;
+        border-radius: 100px;
+      }
+    }
+  }
+}
